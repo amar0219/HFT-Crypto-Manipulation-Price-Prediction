@@ -1,0 +1,21 @@
+# Virtual environment
+hft_env/
+
+# Data files (large files)
+data/
+logs/
+
+# Model weights
+src/models/saved/
+
+# Environment secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

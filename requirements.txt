@@ -1,0 +1,23 @@
+# Data Collection
+requests
+python-binance
+websocket-client
+
+# Data Processing
+pandas
+numpy
+
+# Machine Learning
+torch
+scikit-learn
+
+# Visualization & Dashboard
+streamlit
+plotly
+matplotlib
+seaborn
+
+# Utilities
+python-dotenv
+loguru
+pydantic
